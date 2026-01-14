@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StepUp.in</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {
+  font-family: serif;
+}
+
+/* Top Navbar */
+.top-nav {
+  background-color: #2f4f4f;
+}
+
+.top-nav .nav-link {
+  color: white;
+  font-weight: 500;
+}
+
+.top-nav .nav-link.active {
+  color: #ffb3b3;
+}
+
+.logo {
+  width: 45px;
+}
+
+.search-box {
+  width: 300px;
+  border-radius: 30px;
+}
+
+/* Brand */
+.brand h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+/* Category Menu */
+.category-menu .nav-link {
+  color: black;
+  font-weight: 600;
+  margin: 0 15px;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  margin: 30px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Offer Box */
+.offer-box {
+  position: absolute;
+  top: 80px;
+  right: 60px;
+  background: #222;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 260px;
+}
+
+/* Shop Button */
+.shop-btn {
+  position: absolute;
+  bottom: 80px;
+  right: 120px;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+/* FOOTER */
+.footer{
+  background:#2f4f4f;
+  color:white;
+  padding:60px 30px;
+}
+.footer h5{
+  font-weight:bold;
+  margin-bottom:20px;
+}
+.footer p, .footer li{
+  font-size:15px;
+  line-height:1.6;
+}
+.footer ul{
+  list-style:none;
+  padding:0;
+}
+.footer ul li::before{
+  content:"• ";
+}
+.social-icons i{
+  font-size:22px;
+  margin-right:12px;
+  cursor:pointer;
+}
+.newsletter input{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+}
+.newsletter button{
+  width:100%;
+}
+
+
+</style>
+<body>
+
+<!-- TOP NAVBAR -->
+<nav class="navbar top-nav px-4">
+  <div class="d-flex align-items-center">
+    <img src="logo.jpg" class="logo">
+    <input type="text" class="form-control search-box ms-3" placeholder="Search here">
+  </div>
+
+  <ul class="nav">
+    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+    <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+    <li class="nav-item"><a class="nav-link" href="login.html">Log in</a></li>
+    <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+  </ul>
+</nav>
+
+<!-- BRAND NAME -->
+<div class="brand text-center my-3">
+  <h1>StepUp.in</h1>
+</div>
+
+<hr>
+
+<!-- CATEGORY MENU -->
+<div class="container">
+  <ul class="nav justify-content-center category-menu">
+    <li class="nav-item"><a class="nav-link" href="#">Womens</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Mens</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Kids</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Brands</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+  </ul>
+</div>
+
+<hr>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <img src="ind1.jpg" class="hero-img">
+
+  <div class="offer-box">
+    <h4>mens High Heels</h4>
+    <p>Flat 30% offer for your first order</p>
+  </div>
+
+  <button class="btn btn-light shop-btn">Shop Now</button>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+<!-- CATEGORY TITLES -->
+<div class="container">
+  <div class="row category-row">
+    <div class="col">Mens</div>
+    <div class="col">Womens</div>
+    <div class="col">Kids</div>
+  </div>
+</div>
+
+<!-- NEW & TRENDING -->
+<h2 class="section-title">New &amp; Trending</h2>
+
+<!-- PRODUCTS -->
+<div class="container products">
+  <div class="row g-4">
+
+    <!-- PRODUCT 1 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
+        <div class="product-name">
+          Ophelia Womens Silver<br>
+          Diamante Heel
+        </div>
+        <div class="product-price">
+          MRP : ₹ 2,299
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77">
+        <div class="product-name">
+          Billie Womens Silver<br>
+          Diamante Heel
+        </div>
+        <div class="product-price">
+          MRP : ₹ 3,000
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+        <div class="product-name">
+          Drew Womens Blush Diamante<br>
+          Slip On Shoe
+        </div>
+        <div class="product-price">
+          MRP : ₹ 2,599
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1606813902779-2f75e74c7fa3">
+        <div class="product-name">
+          Drew Womens Navy Diamante<br>
+          Slip On Shoe
+        </div>
+        <div class="product-price">
+          MRP : ₹ 2,599
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// JS placeholder for future actions
+console.log("New & Trending section loaded");
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- CONTACT -->
+      <div class="col-md-3">
+        <h5>Contact Us</h5>
+        <p>
+          We’d love to hear from you!<br>
+          Landline : XXXXXXXXXX<br>
+          WhatsApp : +91XXXXXXXXXX<br>
+          Email : stepup@gmail.com<br>
+          Address : 2/38, yyyyyyyyyy<br>
+          Tenkasi,Tamilnadu, India.
+        </p>
+      </div>
+
+      <!-- SHOP -->
+      <div class="col-md-2">
+        <h5>Shop</h5>
+        <ul>
+          <li>New in</li>
+          <li>Women</li>
+          <li>Men</li>
+          <li>Accessories</li>
+          <li>Heels</li>
+          <li>About us</li>
+        </ul>
+      </div>
+
+      <!-- INFO -->
+      <div class="col-md-2">
+        <h5>Info</h5>
+        <ul>
+          <li>Search</li>
+          <li>Return & Exchange</li>
+          <li>Policy</li>
+          <li>Privacy Policy</li>
+          <li>Terms of Service</li>
+          <li>Shipping Policy</li>
+          <li>Blogs</li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="col-md-2">
+        <h5>Social Media</h5>
+        <div class="social-icons">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-twitter"></i>
+          <i class="bi bi-meta"></i>
+        </div>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="col-md-3">
+        <h5>Lets stay in touch !</h5>
+        <p>
+          Sign up for exclusive offers,
+          original stories,events and more.
+        </p>
+        <div class="newsletter">
+          <input type="email" placeholder="Enter your email">
+          <button class="btn btn-light">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// simple JS placeholder
+console.log("Footer page loaded");
+</script>
+
+
+</body>
+</html>

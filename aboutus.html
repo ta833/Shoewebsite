@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>StepUp.in</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+  font-family: "Times New Roman", serif;
+}
+/* Top Navbar */
+.top-nav {
+  background-color: #2f4f4f;
+}
+
+.top-nav .nav-link {
+  color: white;
+  font-weight: 500;
+}
+
+.top-nav .nav-link.active {
+  color: #ffb3b3;
+}
+
+.logo {
+  width: 45px;
+}
+
+.search-box {
+  width: 300px;
+  border-radius: 30px;
+}
+
+/* Brand */
+.brand h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+/* Category Menu */
+.category-menu .nav-link {
+  color: black;
+  font-weight: 600;
+  margin: 0 15px;
+}
+
+/* FEATURE SECTION */
+.features{
+  text-align:center;
+  padding:80px 20px;
+}
+.features h4{
+  font-weight:bold;
+  margin-bottom:20px;
+}
+.features p{
+  font-size:16px;
+  line-height:1.6;
+  max-width:300px;
+  margin:auto;
+}
+
+/* CIRCLE IMAGE */
+.circle-img{
+  width:350px;
+  height:350px;
+  border-radius:50%;
+  object-fit:cover;
+  margin:-180px auto 40px;
+  display:block;
+  box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+.section{
+  max-width:900px;
+  margin:auto;
+  margin-bottom:50px;
+}
+
+.section h2{
+  font-weight:bold;
+  margin-bottom:20px;
+}
+
+.section p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+
+/* FOOTER */
+.footer{
+  background:#2f4f4f;
+  color:white;
+  padding:60px 30px;
+}
+.footer h5{
+  font-weight:bold;
+  margin-bottom:20px;
+}
+.footer p, .footer li{
+  font-size:15px;
+  line-height:1.6;
+}
+.footer ul{
+  list-style:none;
+  padding:0;
+}
+.footer ul li::before{
+  content:"• ";
+}
+.social-icons i{
+  font-size:22px;
+  margin-right:12px;
+  cursor:pointer;
+}
+.newsletter input{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+}
+.newsletter button{
+  width:100%;
+}
+</style>
+</head>
+
+<body>
+  <!-- TOP NAVBAR -->
+<nav class="navbar top-nav px-4">
+  <div class="d-flex align-items-center">
+    <img src="logo.jpg" class="logo">
+    <input type="text" class="form-control search-box ms-3" placeholder="Search here">
+  </div>
+
+  <ul class="nav">
+    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+    <li class="nav-item"><a class="nav-link active" href="aboutus.html">About Us</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+    <li class="nav-item"><a class="nav-link" href="login.html">Log in</a></li>
+    <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+  </ul>
+</nav>
+
+<!-- BRAND NAME -->
+<div class="brand text-center my-3">
+  <h1>StepUp.in</h1>
+</div>
+
+<hr>
+
+<!-- CATEGORY MENU -->
+<div class="container">
+  <ul class="nav justify-content-center category-menu">
+    <li class="nav-item"><a class="nav-link" href="#">Womens</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Mens</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Kids</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Brands</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+  </ul>
+</div>
+
+<hr>
+<!-- ABOUT STEPUP -->
+<div class="section">
+  <h2>About StepUp</h2>
+  <p>
+    StepUp is a modern footwear brand built for comfort and confidence.<br>
+    We design shoes that combine simplicity, durability, and style.<br>
+    Every product is carefully crafted with attention to detail.<br>
+    Our focus is on everyday wear that feels effortless.<br>
+    We believe good footwear supports your lifestyle naturally.<br>
+    StepUp is where quality meets comfort in every step.
+  </p>
+</div>
+
+<!-- OUR MISSION -->
+<div class="section">
+  <h2>Our Mission</h2>
+  <p>
+    Our mission is to create footwear that feels as good as it looks.<br>
+    We aim to provide long-lasting comfort for daily use.<br>
+    Sustainability and responsible sourcing guide our choices.<br>
+    We focus on honest design without unnecessary extras.<br>
+    Customer satisfaction is at the heart of everything we do.<br>
+    StepUp exists to help you move forward with confidence.
+  </p>
+</div>
+
+<script>
+// JS placeholder (for future animations or effects)
+console.log("About & Mission loaded");
+</script>
+
+
+<!-- CIRCLE IMAGE -->
+<img src="abt1.jpg"
+     class="circle-img" alt="Shoes">
+
+<!-- FEATURES -->
+<section class="features container">
+  <div class="row">
+    <div class="col-md-4">
+      <h4>Simplicity In Design</h4>
+      <p>
+        No flashy logos,No senseless details,
+        Just the world’s most comfortable shoes,
+        made naturally and designed practically,
+        It’s that simple.
+      </p>
+    </div>
+
+    <div class="col-md-4">
+      <h4>Confidence in Comfort</h4>
+      <p>
+        Trying is believing.Give our shoes a
+        shot for 30 days,and if you’re not
+        walking on cloud nine,we’ll take them
+        back-no questions asked.
+      </p>
+    </div>
+
+    <div class="col-md-4">
+      <h4>Made from Nature</h4>
+      <p>
+        The footwear industry often overlooks
+        mother Nature’s materials in favor of
+        cheaper,synthetic alternatives.We think
+        it’s time to change that.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- CONTACT -->
+      <div class="col-md-3">
+        <h5>Contact Us</h5>
+        <p>
+          We’d love to hear from you!<br>
+          Landline : XXXXXXXXXX<br>
+          WhatsApp : +91XXXXXXXXXX<br>
+          Email : stepup@gmail.com<br>
+          Address : 2/38, yyyyyyyyyy<br>
+          Tenkasi,Tamilnadu, India.
+        </p>
+      </div>
+
+      <!-- SHOP -->
+      <div class="col-md-2">
+        <h5>Shop</h5>
+        <ul>
+          <li>New in</li>
+          <li>Women</li>
+          <li>Men</li>
+          <li>Accessories</li>
+          <li>Heels</li>
+          <li>About us</li>
+        </ul>
+      </div>
+
+      <!-- INFO -->
+      <div class="col-md-2">
+        <h5>Info</h5>
+        <ul>
+          <li>Search</li>
+          <li>Return & Exchange</li>
+          <li>Policy</li>
+          <li>Privacy Policy</li>
+          <li>Terms of Service</li>
+          <li>Shipping Policy</li>
+          <li>Blogs</li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="col-md-2">
+        <h5>Social Media</h5>
+        <div class="social-icons">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-twitter"></i>
+          <i class="bi bi-meta"></i>
+        </div>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="col-md-3">
+        <h5>Lets stay in touch !</h5>
+        <p>
+          Sign up for exclusive offers,
+          original stories,events and more.
+        </p>
+        <div class="newsletter">
+          <input type="email" placeholder="Enter your email">
+          <button class="btn btn-light">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// simple JS placeholder
+console.log("Footer page loaded");
+</script>
+
+</body>
+</html>
